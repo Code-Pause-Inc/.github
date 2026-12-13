@@ -61,7 +61,7 @@ Code Pause, Inc. develops advanced communications, software, and data technologi
 
 - **Rust where the trust boundaries live.** Gateways, relays, media pipelines, and the WebAssembly browser player.
 - **TypeScript where the people do.** React 19 frontends, Bun and Hono services, Drizzle and PostgreSQL.
-- **Standards first.** Media over QUIC, WebTransport, WHIP, LL-HLS, FHIR, DTN and Bundle Protocol v7 through the [Pale Blue Systems Foundation](https://github.com/Pale-Blue-Systems).
+- **Standards first.** Media over QUIC, WebTransport, WHIP, LL-HLS, FHIR, DTN and Bundle Protocol v7. [Pale Blue Systems](https://github.com/Pale-Blue-Systems) is part of Code Pause Inc. The Pale Blue Systems Foundation is proposed as a future steward of the open PBS protocol and is not active.
 - **Security past today's requirements.** Hybrid X25519 + ML-KEM post-quantum key exchange, hardware-attested confidential computing, HIPAA-grade architecture by construction.
 - **Edge-native delivery.** Cloudflare Workers and the Cloudflare MoQ relay network, Google Cloud Run, and satellite-backed ingestion.
 - **Disciplined agentic engineering.** Strict roadmaps, local validation gates, and a human in the loop on every shipped system.
